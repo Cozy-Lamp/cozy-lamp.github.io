@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cozy Lamp</title>
+<meta name="description" content="Apps da Cozy Lamp e as políticas de privacidade de cada um.">
+<style>
+  :root {
+    --bg: #F6F5F2;
+    --surface: #FFFFFF;
+    --ink: #1E1F22;
+    --muted: #55585E;
+    --link: #1F4E8C;
+    --line: #DEDBD4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141518;
+      --surface: #1D1F23;
+      --ink: #ECEDEF;
+      --muted: #B9BCC2;
+      --link: #9DC0EE;
+      --line: #33363C;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+  .lead { color: var(--muted); margin: 0 0 2.5rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  li {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.1rem 1.35rem;
+  }
+  h2 { font-size: 1.2rem; margin: 0 0 0.2rem; }
+  li p { margin: 0 0 0.5rem; color: var(--muted); }
+  a { color: var(--link); }
+  footer { color: var(--muted); border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.25rem; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cozy Lamp</h1>
+  <p class="lead">Apps simples para o dia a dia.</p>
+
+  <ul>
+    <li>
+      <h2>Glup</h2>
+      <p>Lembretes para beber água.</p>
+      <a href="glup/privacidade/">Política de Privacidade do Glup</a>
+    </li>
+    <li>
+      <h2>Sementes de Fé</h2>
+      <p>Versículos, salmos, orações e mensagens para ler e compartilhar.</p>
+      <a href="sementes/privacidade/">Política de Privacidade do Sementes de Fé</a>
+    </li>
+  </ul>
+
+  <footer>
+    <p>Contato: <a href="mailto:cozylampbeat@gmail.com">cozylampbeat@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
